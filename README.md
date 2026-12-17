@@ -1,5 +1,6 @@
 # Cat's Out-of-Office
 
+![bounty](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)
 ![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1imp2/rank.svg)
 ![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Unicatsolana/cat-s-out-of-office-aa7fccc5-e1imp2/reward.svg)
 
