@@ -7,4 +7,4 @@
 Writes one out-of-office auto-reply line, in the cat's voice, to
 `/output/entry.txt`. Run: `python3 main.py`
 
-Bounty: https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5
+Entry for the [make.fun bounty](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5).
